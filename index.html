@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>郭子鑫 · 内容运营 × 视觉生产 / Guo Zixin — Content Ops × Visual Production</title>
+<meta name="description" content="郭子鑫 — 内容运营 / 摄影 / 短视频策划。会运营、也会拍。小红书「两只鸭」操盘者，企业公众号原创内容运营，腾讯一级代理短视频投放经验。" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Space+Mono:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper: '#F4EFE6',
+          paperdark: '#EAE3D5',
+          ink: '#1A1714',
+          ink2: '#3A332C',
+          mute: '#7A6F60',
+          mute2: '#A89B89',
+          rule: '#C9BFAD',
+          vermilion: '#C8412E',
+          vermdeep: '#9C2E1E',
+          gold: '#A88542',
+        },
+        fontFamily: {
+          serif: ['"Noto Serif SC"', '"Cormorant Garamond"', 'serif'],
+          sans: ['"Noto Sans SC"', 'system-ui', 'sans-serif'],
+          display: ['"Playfair Display"', '"Noto Serif SC"', 'serif'],
+          mono: ['"Space Mono"', 'monospace'],
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  :root { color-scheme: light; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: #F4EFE6;
+    color: #1A1714;
+    font-family: '"Noto Sans SC"', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(rgba(26,23,20,0.035) 1px, transparent 1px),
+      radial-gradient(rgba(26,23,20,0.02) 1px, transparent 1px);
+    background-size: 3px 3px, 7px 7px;
+    background-position: 0 0, 1px 1px;
+  }
+
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    opacity: 0.6;
+    z-index: 1;
+    mix-blend-mode: multiply;
+  }
+
+  main, nav.sidenav, header { position: relative; z-index: 2; }
+
+  .vert { writing-mode: vertical-rl; text-orientation: mixed; }
+
+  .display-num {
+    font-family: '"Playfair Display"', '"Noto Serif SC"', serif;
+    font-weight: 900;
+    font-feature-settings: "lnum", "tnum";
+    letter-spacing: -0.02em;
+    line-height: 0.9;
+  }
+
+  .mono { font-family: '"Space Mono"', monospace; }
+  .serif { font-family: '"Noto Serif SC"', serif; }
+  .display { font-family: '"Playfair Display"', serif; }
+  .ital { font-family: '"Cormorant Garamond"', serif; font-style: italic; }
+
+  .link-u {
+    background-image: linear-gradient(to right, #1A1714 0%, #1A1714 100%);
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    transition: background-size .3s ease;
+  }
+  .link-u:hover { background-size: 100% 2px; }
+  .link-uv {
+    background-image: linear-gradient(to right, #C8412E 0%, #C8412E 100%);
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    color: #C8412E;
+    transition: background-size .3s ease;
+  }
+  .link-uv:hover { background-size: 100% 2px; }
+
+  @keyframes riseIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .rise { opacity: 0; animation: riseIn .9s cubic-bezier(.2,.7,.2,1) forwards; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .fade { opacity: 0; animation: fadeIn 1.2s ease forwards; }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .marquee-track { animation: marquee 55s linear infinite; }
+
+  .hrule {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #C9BFAD 15%, #C9BFAD 85%, transparent);
+  }
+
+  .nav-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #A89B89;
+    transition: all .25s ease;
+  }
+  .nav-item:hover .nav-dot,
+  .nav-item.active .nav-dot {
+    background: #C8412E;
+    transform: scale(1.6);
+  }
+  .nav-item:hover .nav-label,
+  .nav-item.active .nav-label { color: #1A1714; }
+
+  .case:hover .case-title { color: #C8412E; }
+  .case:hover .case-arrow { transform: translate(4px,-4px); }
+  .case-arrow { transition: transform .3s ease; }
+
+  .stamp {
+    border: 2px solid #C8412E;
+    color: #C8412E;
+    padding: 4px 12px;
+    font-family: '"Space Mono"', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    transform: rotate(-4deg);
+    display: inline-block;
+    background: rgba(244,239,230,0.6);
+  }
+  .stamp-dark {
+    border: 1.5px solid #1A1714;
+    color: #1A1714;
+    padding: 3px 10px;
+    font-family: '"Space Mono"', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    display: inline-block;
+    transition: all .25s ease;
+  }
+  .stamp-dark:hover {
+    background: #C8412E;
+    color: #F4EFE6;
+    border-color: #C8412E;
+  }
+
+  .tnum { font-feature-settings: "tnum", "lnum"; }
+  section { scroll-margin-top: 40px; }
+
+  .sec-num {
+    font-family: '"Space Mono"', monospace;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: #C8412E;
+  }
+
+  .b-rule { border-color: #C9BFAD; }
+
+  .pullq {
+    font-family: '"Noto Serif SC"', serif;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .ribbon-item { position: relative; }
+  .ribbon-item::before {
+    content: "❋";
+    position: absolute;
+    left: -1.2em;
+    top: 0;
+    color: #C8412E;
+    font-size: 0.7em;
+  }
+
+  /* ===========================================
+     视觉作品卡片 — 占位渐变背景
+     如要替换为你的真实照片：
+     1. 把对应 .vwork 上的 vwork-1 / vwork-2 ... 类移除
+     2. 在 style 里加：background-image:url('your-photo.jpg');background-size:cover;background-position:center;
+     =========================================== */
+  .vwork {
+    position: relative;
+    overflow: hidden;
+    transition: transform .5s cubic-bezier(.2,.7,.2,1);
+  }
+  .vwork:hover { transform: translateY(-4px); }
+  .vwork::after {
+    content: "";
+    position: absolute; inset: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.6) 100%);
+    pointer-events: none;
+    z-index: 2;
+  }
+  .vwork-1 { background: linear-gradient(135deg, #2A2520 0%, #4A3F35 50%, #1A1714 100%); }
+  .vwork-2 { background: linear-gradient(160deg, #C8412E 0%, #9C2E1E 50%, #3A1810 100%); }
+  .vwork-3 { background: linear-gradient(45deg, #EAE3D5 0%, #A88542 50%, #6B5230 100%); }
+  .vwork-4 { background: linear-gradient(200deg, #1A1714 0%, #3A332C 60%, #7A6F60 100%); }
+  .vwork-5 { background: linear-gradient(135deg, #3A332C 0%, #C8412E 100%); }
+
+  .vwork::before {
+    content: "";
+    position: absolute; inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n2'><feTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.12 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n2)'/></svg>");
+    opacity: 0.7;
+    mix-blend-mode: overlay;
+    z-index: 1;
+  }
+
+  .vwork-content { position: relative; z-index: 3; }
+
+  @media (max-width: 1023px) {
+    .vert-mobile-hide { display: none; }
+  }
+</style>
+</head>
+<body class="overflow-x-hidden">
+
+<!-- ==================== SIDE NAV ==================== -->
+<nav class="sidenav fixed left-6 top-1/2 -translate-y-1/2 z-30 hidden lg:flex flex-col gap-5">
+  <a href="#top" class="nav-item active flex items-center gap-3 group">
+    <span class="nav-dot"></span>
+    <span class="nav-label mono text-[10px] tracking-[0.2em] text-mute uppercase">00 · Intro</span>
+  </a>
+  <a href="#numbers" class="nav-item flex items-center gap-3 group">
+    <span class="nav-dot"></span>
+    <span class="nav-label mono text-[10px] tracking-[0.2em] text-mute uppercase">01 · Data</span>
+  </a>
+  <a href="#visual" class="nav-item flex items-center gap-3 group">
+    <span class="nav-dot"></span>
+    <span class="nav-label mono text-[10px] tracking-[0.2em] text-mute uppercase">02 · Visual</span>
+  </a>
+  <a href="#cases" class="nav-item flex items-center gap-3 group">
+    <span class="nav-dot"></span>
+    <span class="nav-label mono text-[10px] tracking-[0.2em] text-mute uppercase">03 · Cases</span>
+  </a>
+  <a href="#skills" class="nav-item flex items-center gap-3 group">
+    <span class="nav-dot"></span>
+    <span class="nav-label mono text-[10px] tracking-[0.2em] text-mute uppercase">04 · Skills</span>
+  </a>
+  <a href="#about" class="nav-item flex items-center gap-3 group">
+    <span class="nav-dot"></span>
+    <span class="nav-label mono text-[10px] tracking-[0.2em] text-mute uppercase">05 · About</span>
+  </a>
+  <a href="#contact" class="nav-item flex items-center gap-3 group">
+    <span class="nav-dot"></span>
+    <span class="nav-label mono text-[10px] tracking-[0.2em] text-mute uppercase">06 · Contact</span>
+  </a>
+</nav>
+
+<!-- ==================== TOP MASTHEAD ==================== -->
+<header id="top" class="border-b b-rule">
+  <div class="max-w-[1200px] mx-auto px-6 lg:px-16 py-4 flex items-center justify-between text-[11px] mono tracking-[0.2em] text-mute uppercase">
+    <div>VOL.01 · 内容运营 × 视觉生产 / CONTENT OPS × VISUAL PRODUCTION</div>
+    <div class="hidden md:block">2026 · 春招 / SPRING RECRUITMENT</div>
+    <div>NO. 001</div>
+  </div>
+</header>
+
+<!-- ==================== HERO ==================== -->
+<section class="relative pt-16 lg:pt-24 pb-20 lg:pb-32 px-6 lg:px-20 overflow-hidden">
+
+  <div class="vert-mobile-hide absolute right-6 top-32 text-[10px] mono tracking-[0.3em] text-mute uppercase vert">
+    GUO ZIXIN — Operator who shoots · Shooter who operates
+  </div>
+
+  <div class="max-w-[1100px] mx-auto">
+
+    <div class="flex items-baseline gap-4 mb-6 fade" style="animation-delay:0s">
+      <span class="sec-num">§ 00 / INTRODUCTION</span>
+      <span class="text-mute2 mono text-[11px]">— 你好</span>
+    </div>
+
+    <h1 class="serif font-black tracking-tight leading-[0.95] mb-8 rise" style="animation-delay:.1s">
+      <span class="block text-[64px] md:text-[110px] lg:text-[140px]">郭子鑫</span>
+      <span class="display ital text-mute text-[28px] md:text-[44px] lg:text-[56px] block -mt-2 lg:-mt-4 font-normal">Guo&nbsp;Zixin</span>
+    </h1>
+
+    <div class="grid grid-cols-12 gap-6 lg:gap-10 mt-12">
+      <div class="col-span-12 lg:col-span-7 rise" style="animation-delay:.3s">
+        <p class="serif text-2xl md:text-3xl lg:text-[38px] leading-[1.4] text-ink font-medium">
+          会<span class="text-vermilion">运营</span>，也会<span class="text-vermilion">拍</span>。<br>
+          <span class="text-mute2 text-xl md:text-2xl lg:text-[26px] font-normal">一个人，能跑完从镜头到数据的整条内容链路。</span>
+        </p>
+        <p class="mt-8 text-base md:text-lg leading-[1.85] text-ink2 max-w-[58ch]">
+          编导出身、运营落脚。操盘过小红书 <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="link-uv font-medium">「两只鸭」</a> 0→1 个人 IP、企业级公众号原创内容矩阵，以及月均三千万规模的腾讯短视频投放业务。手上有相机、肩上有脚架、电脑里有数据看板 —— 这是我的工作方式。
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-3 items-center">
+          <span class="stamp">CONTENT&nbsp;OPS</span>
+          <span class="display ital text-mute text-xl">+</span>
+          <span class="stamp">VISUAL&nbsp;PRODUCER</span>
+          <span class="display ital text-mute text-xl">+</span>
+          <span class="stamp">DATA&nbsp;OBSESSED</span>
+        </div>
+      </div>
+
+      <aside class="col-span-12 lg:col-span-4 lg:col-start-9 rise" style="animation-delay:.5s">
+        <div class="border-t-2 border-ink pt-4 space-y-3 text-sm">
+          <div class="flex justify-between items-baseline">
+            <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">求职方向</span>
+            <span class="serif text-ink font-medium text-right">内容 / 社区 / 新媒体运营</span>
+          </div>
+          <div class="hrule"></div>
+          <div class="flex justify-between items-baseline">
+            <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">学历</span>
+            <span class="serif text-ink text-right">硕士在读 · 韩国国立木浦大学</span>
+          </div>
+          <div class="hrule"></div>
+          <div class="flex justify-between items-baseline">
+            <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">视觉作品</span>
+            <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="serif text-vermilion text-right link-uv">小红书 @两只鸭 ↗</a>
+          </div>
+          <div class="hrule"></div>
+          <div class="flex justify-between items-baseline">
+            <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">语言</span>
+            <span class="serif text-ink text-right">中 · EN (TOEFL 100) · KO (TOPIK 3)</span>
+          </div>
+          <div class="hrule"></div>
+          <div class="flex justify-between items-baseline pt-2">
+            <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">状态</span>
+            <span><span class="stamp">OPEN&nbsp;TO&nbsp;HIRE</span></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="mt-16 flex flex-wrap gap-2 text-[12px] rise" style="animation-delay:.7s">
+      <span class="mono text-mute tracking-widest mr-2">TAGS /</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">小红书运营</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">公众号原创</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">短视频策划</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">摄影</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">视频剪辑</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">A/B 测试</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">数据复盘</span>
+      <span class="border b-rule rounded-full px-3 py-1 serif text-ink2">视觉叙事</span>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== MARQUEE BREAK ==================== -->
+<div class="border-y-2 border-ink py-3 overflow-hidden bg-ink text-paper">
+  <div class="flex whitespace-nowrap marquee-track">
+    <div class="flex gap-12 px-6 mono text-sm tracking-[0.25em]">
+      <span>5,036 LIKES</span><span class="text-vermilion">✦</span>
+      <span>49,700 IMPRESSIONS</span><span class="text-vermilion">✦</span>
+      <span>12,000+ SINGLE-POST VIEWS</span><span class="text-vermilion">✦</span>
+      <span>📷 SELF-PRODUCED</span><span class="text-vermilion">✦</span>
+      <span>30M/MONTH AD DELIVERY</span><span class="text-vermilion">✦</span>
+      <span>80+ ORIGINAL ARTICLES</span><span class="text-vermilion">✦</span>
+      <span>12% OPEN RATE</span><span class="text-vermilion">✦</span>
+    </div>
+    <div class="flex gap-12 px-6 mono text-sm tracking-[0.25em]">
+      <span>5,036 LIKES</span><span class="text-vermilion">✦</span>
+      <span>49,700 IMPRESSIONS</span><span class="text-vermilion">✦</span>
+      <span>12,000+ SINGLE-POST VIEWS</span><span class="text-vermilion">✦</span>
+      <span>📷 SELF-PRODUCED</span><span class="text-vermilion">✦</span>
+      <span>30M/MONTH AD DELIVERY</span><span class="text-vermilion">✦</span>
+      <span>80+ ORIGINAL ARTICLES</span><span class="text-vermilion">✦</span>
+      <span>12% OPEN RATE</span><span class="text-vermilion">✦</span>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== KEY NUMBERS ==================== -->
+<section id="numbers" class="py-24 lg:py-32 px-6 lg:px-20">
+  <div class="max-w-[1100px] mx-auto">
+
+    <div class="flex items-baseline gap-4 mb-10">
+      <span class="sec-num">§ 01 / DATA AT A GLANCE</span>
+      <span class="text-mute2 mono text-[11px]">— 核心数据</span>
+    </div>
+
+    <h2 class="serif text-3xl md:text-5xl font-bold mb-4 leading-tight">运营，是把<br class="md:hidden">"<span class="text-vermilion">可量化的结果</span>"<br>从混乱中提取出来。</h2>
+    <p class="text-mute serif max-w-[60ch] mt-4 mb-16">下列数字来自三段真实业务：个人 IP 项目（小红书图文与短视频均为自摄自剪）、企业新媒体、品牌广告投放。它们是我对"什么算做成"的最直接回答。</p>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-px bg-rule border b-rule">
+
+      <div class="bg-paper p-6 lg:p-8 flex flex-col justify-between min-h-[200px] lg:min-h-[240px]">
+        <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">01 · 小红书 · 累计赞藏</span>
+        <div>
+          <div class="display-num text-6xl lg:text-8xl text-ink tnum">5,036</div>
+          <p class="text-xs text-mute mt-3 serif">@两只鸭 · 半年累积</p>
+        </div>
+      </div>
+
+      <div class="bg-paper p-6 lg:p-8 flex flex-col justify-between min-h-[200px] lg:min-h-[240px]">
+        <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">02 · 小红书 · 累计曝光</span>
+        <div>
+          <div class="display-num text-6xl lg:text-8xl text-ink tnum">4.97<span class="text-vermilion text-4xl lg:text-5xl">万+</span></div>
+          <p class="text-xs text-mute mt-3 serif">笔记累计自然流量</p>
+        </div>
+      </div>
+
+      <div class="bg-paper p-6 lg:p-8 flex flex-col justify-between min-h-[200px] lg:min-h-[240px]">
+        <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">03 · 单篇笔记 · 最高浏览</span>
+        <div>
+          <div class="display-num text-6xl lg:text-8xl text-vermilion tnum">1.2<span class="text-4xl lg:text-5xl">万+</span></div>
+          <p class="text-xs text-mute mt-3 serif">代表笔记 · 验证选题模型</p>
+        </div>
+      </div>
+
+      <div class="bg-paper p-6 lg:p-8 flex flex-col justify-between min-h-[200px] lg:min-h-[240px]">
+        <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">04 · 公众号 · 单篇最高阅读</span>
+        <div>
+          <div class="display-num text-6xl lg:text-8xl text-ink tnum">2.5<span class="text-vermilion text-4xl lg:text-5xl">万</span></div>
+          <p class="text-xs text-mute mt-3 serif">企业燃气服务号 · 自然增长</p>
+        </div>
+      </div>
+
+      <div class="bg-paper p-6 lg:p-8 flex flex-col justify-between min-h-[200px] lg:min-h-[240px]">
+        <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">05 · 公众号 · 平均打开率</span>
+        <div>
+          <div class="display-num text-6xl lg:text-8xl text-ink tnum">12<span class="text-4xl lg:text-5xl">%</span></div>
+          <p class="text-xs text-mute mt-3 serif">超出行业均值 30%+</p>
+        </div>
+      </div>
+
+      <div class="bg-paper p-6 lg:p-8 flex flex-col justify-between min-h-[200px] lg:min-h-[240px]">
+        <span class="mono text-[10px] tracking-[0.2em] text-mute uppercase">06 · 广告投放 · 月均规模</span>
+        <div>
+          <div class="display-num text-6xl lg:text-8xl text-ink tnum">3,000<span class="text-vermilion text-4xl lg:text-5xl">万+</span></div>
+          <p class="text-xs text-mute mt-3 serif">腾讯一级代理 · 大健康赛道</p>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="mt-10 text-xs mono text-mute tracking-wider text-right">— 数据统计截至 2026 / 03</p>
+  </div>
+</section>
+
+<!-- ==================== VISUAL WORKS ==================== -->
+<section id="visual" class="py-24 lg:py-32 px-6 lg:px-20 bg-ink text-paper relative overflow-hidden">
+
+  <div class="vert-mobile-hide absolute right-4 top-24 vert mono text-[10px] tracking-[0.35em] text-mute2 uppercase">
+    VISUAL WORKS — 摄影 / 短视频 / 视觉叙事
+  </div>
+
+  <div class="max-w-[1100px] mx-auto">
+
+    <div class="flex items-baseline gap-4 mb-10">
+      <span class="mono text-[11px] tracking-[0.25em] text-vermilion">§ 02 / VISUAL WORKS</span>
+      <span class="text-mute2 mono text-[11px]">— 视觉作品</span>
+    </div>
+
+    <h2 class="serif text-3xl md:text-5xl font-bold mb-4 leading-tight text-paper">
+      做内容的人，<br>不应该等别人拍。
+    </h2>
+    <p class="text-mute2 serif max-w-[60ch] mt-4 mb-12 text-base md:text-lg leading-relaxed">
+      影视编导本科出身，<span class="text-paper">校园 / 商业 / 自媒体 / 国际短片</span> 全维度实操经验。脚本、镜头、灯光、剪辑、调色都能独立完成 —— 当运营需要素材，我不用排期、不用对接、不用等。
+    </p>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 lg:gap-4 mb-12">
+
+      <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="vwork vwork-1 aspect-[4/5] block group">
+        <div class="vwork-content absolute inset-0 p-5 flex flex-col justify-between">
+          <div class="flex items-start justify-between">
+            <span class="mono text-[10px] tracking-widest text-paper/80 uppercase">№ 01</span>
+            <span class="mono text-[10px] tracking-widest text-paper/60">PHOTO</span>
+          </div>
+          <div>
+            <h4 class="serif text-paper text-xl font-bold leading-tight">纪实摄影</h4>
+            <p class="text-paper/70 text-xs mt-1 serif">城市切片 · 人文记录</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="vwork vwork-2 aspect-[4/5] block group">
+        <div class="vwork-content absolute inset-0 p-5 flex flex-col justify-between">
+          <div class="flex items-start justify-between">
+            <span class="mono text-[10px] tracking-widest text-paper/80 uppercase">№ 02</span>
+            <span class="mono text-[10px] tracking-widest text-paper/60">VIDEO</span>
+          </div>
+          <div>
+            <h4 class="serif text-paper text-xl font-bold leading-tight">短视频策划</h4>
+            <p class="text-paper/70 text-xs mt-1 serif">脚本 → 拍摄 → 剪辑</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="vwork vwork-3 aspect-[4/5] block group">
+        <div class="vwork-content absolute inset-0 p-5 flex flex-col justify-between">
+          <div class="flex items-start justify-between">
+            <span class="mono text-[10px] tracking-widest text-ink/80 uppercase">№ 03</span>
+            <span class="mono text-[10px] tracking-widest text-ink/60">PHOTO</span>
+          </div>
+          <div>
+            <h4 class="serif text-ink text-xl font-bold leading-tight">摄影集解读</h4>
+            <p class="text-ink/70 text-xs mt-1 serif">大师作品 · 知识拆解</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="vwork vwork-4 aspect-[4/5] block group">
+        <div class="vwork-content absolute inset-0 p-5 flex flex-col justify-between">
+          <div class="flex items-start justify-between">
+            <span class="mono text-[10px] tracking-widest text-paper/80 uppercase">№ 04</span>
+            <span class="mono text-[10px] tracking-widest text-paper/60">PHOTO</span>
+          </div>
+          <div>
+            <h4 class="serif text-paper text-xl font-bold leading-tight">城市空间</h4>
+            <p class="text-paper/70 text-xs mt-1 serif">建筑 · 街景 · 光线</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="vwork vwork-5 aspect-[4/5] block group">
+        <div class="vwork-content absolute inset-0 p-5 flex flex-col justify-between">
+          <div class="flex items-start justify-between">
+            <span class="mono text-[10px] tracking-widest text-paper/80 uppercase">№ 05</span>
+            <span class="mono text-[10px] tracking-widest text-paper/60">FILM</span>
+          </div>
+          <div>
+            <h4 class="serif text-paper text-xl font-bold leading-tight">影像作品</h4>
+            <p class="text-paper/70 text-xs mt-1 serif">国际短片节入围 / 提名</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="aspect-[4/5] block group border-2 border-paper/40 hover:border-vermilion hover:bg-vermilion/5 transition-colors p-5 flex flex-col justify-between relative">
+        <div class="flex items-start justify-between">
+          <span class="mono text-[10px] tracking-widest text-paper/80 uppercase">→</span>
+          <span class="mono text-[10px] tracking-widest text-vermilion uppercase">全部作品</span>
+        </div>
+        <div>
+          <h4 class="serif text-paper text-xl font-bold leading-tight">小红书 <span class="text-vermilion">@两只鸭</span></h4>
+          <p class="text-paper/70 text-xs mt-2 serif">查看完整影像档案 ↗</p>
+          <div class="mt-4 mono text-[10px] tracking-widest text-paper/50">
+            xiaohongshu.com/<br>user/profile/5d13...c04e
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="flex flex-wrap gap-2 items-center text-[11px]">
+      <span class="mono text-mute2 tracking-widest mr-2">CAN&nbsp;DO /</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">人像摄影</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">纪实摄影</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">风光 / 建筑</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">短视频脚本</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">分镜 / 拍摄</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">剪辑 / 调色</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">无人机航拍</span>
+      <span class="border border-paper/30 rounded-full px-3 py-1 serif text-paper/90">封面设计</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== CASE STUDIES ==================== -->
+<section id="cases" class="py-24 lg:py-32 px-6 lg:px-20 bg-paperdark relative">
+
+  <div class="vert-mobile-hide absolute left-4 top-24 vert mono text-[10px] tracking-[0.35em] text-mute uppercase">
+    CASE FILES — 三段真实业务，三种内容形态
+  </div>
+
+  <div class="max-w-[1100px] mx-auto">
+
+    <div class="flex items-baseline gap-4 mb-10">
+      <span class="sec-num">§ 03 / CASE FILES</span>
+      <span class="text-mute2 mono text-[11px]">— 项目档案</span>
+    </div>
+
+    <h2 class="serif text-3xl md:text-5xl font-bold mb-16 leading-tight">从个人 IP 到企业号到品牌投放，<br>三段经验拼出一条<span class="text-vermilion">"内容—增长—转化"</span>链路。</h2>
+
+    <!-- CASE 01 -->
+    <article class="case grid grid-cols-12 gap-6 lg:gap-10 mb-24 pb-24 border-b b-rule cursor-default">
+      <div class="col-span-12 lg:col-span-3">
+        <div class="mono text-[11px] tracking-[0.25em] text-vermilion mb-3">CASE / 01</div>
+        <div class="serif text-mute text-sm mb-2">2025.07 — 至今 · 项目 Owner</div>
+        <div class="serif text-mute text-sm mb-6">个人项目 / 0→1</div>
+        <div class="mono text-[10px] tracking-widest text-mute uppercase">DELIVERABLES</div>
+        <div class="serif text-sm mt-2 text-ink2">账号定位 · 内容栏目 · 自摄自剪 · 增长策略 · 数据看板</div>
+        <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="inline-block mt-5 stamp-dark">查看账号 @两只鸭 ↗</a>
+      </div>
+
+      <div class="col-span-12 lg:col-span-9">
+        <h3 class="case-title serif text-2xl md:text-4xl font-bold mb-3 transition-colors leading-tight">
+          小红书 0→1 个人 IP · <span class="text-vermilion">@两只鸭</span> · 摄影内容垂类
+          <span class="case-arrow inline-block ml-2 text-vermilion text-xl">↗</span>
+        </h3>
+
+        <p class="pullq text-lg md:text-xl text-ink2 max-w-[60ch] mb-8 border-l-2 border-vermilion pl-5">
+          作为单人 Owner，半年内把账号从零跑通"选题—制作—发布—复盘"的完整闭环；所有素材自摄自剪，运营与生产合一。
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 项目搭建</div>
+            <p class="text-sm text-ink2 leading-relaxed">独立完成账号定位（摄影大师 / 纪实摄影 / 城市空间 / 摄影集解读），构建垂直内容栏目矩阵。</p>
+          </div>
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 数据驱动</div>
+            <p class="text-sm text-ink2 leading-relaxed">基于曝光、点击、收藏、评论搭建多维指标看板，对封面、标题、图文形式进行 A/B 测试与快速迭代。</p>
+          </div>
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 业务成果</div>
+            <p class="text-sm text-ink2 leading-relaxed">累计赞藏 5,036、笔记累计曝光 4.97 万+，单篇浏览破 1.2 万+，另有单篇赞藏 439。</p>
+          </div>
+        </div>
+
+        <div class="border-t border-b b-rule py-5 flex flex-wrap gap-x-10 gap-y-3">
+          <div>
+            <div class="display-num text-3xl text-ink tnum">5,036</div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">累计赞藏</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-ink tnum">4.97<span class="text-vermilion">万</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">累计曝光</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-vermilion tnum">1.2<span>万+</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">单篇最高</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-ink tnum">6&nbsp;mo</div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">项目周期</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 02 -->
+    <article class="case grid grid-cols-12 gap-6 lg:gap-10 mb-24 pb-24 border-b b-rule cursor-default">
+      <div class="col-span-12 lg:col-span-3">
+        <div class="mono text-[11px] tracking-[0.25em] text-vermilion mb-3">CASE / 02</div>
+        <div class="serif text-mute text-sm mb-2">2024.06 — 2024.09</div>
+        <div class="serif text-mute text-sm mb-6">河南鸿达能源 · 新媒体运营实习生</div>
+        <div class="mono text-[10px] tracking-widest text-mute uppercase">DELIVERABLES</div>
+        <div class="serif text-sm mt-2 text-ink2">公众号原创 · 选题机制 · 素材库 · 行业内容资产</div>
+      </div>
+
+      <div class="col-span-12 lg:col-span-9">
+        <h3 class="case-title serif text-2xl md:text-4xl font-bold mb-3 transition-colors leading-tight">
+          企业公众号 · 燃气服务号原创内容运营
+          <span class="case-arrow inline-block ml-2 text-vermilion text-xl">↗</span>
+        </h3>
+
+        <p class="pullq text-lg md:text-xl text-ink2 max-w-[60ch] mb-8 border-l-2 border-vermilion pl-5">
+          独立运营 B 端属性偏强的企业服务号，在工具型内容里跑出"高打开率 + 行业外溢"的双重价值。
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 内容构建</div>
+            <p class="text-sm text-ink2 leading-relaxed">独立运营企业燃气服务号，完成 80+ 篇原创（安全科普 / 政策解读 / 民生服务），选题对齐用气高峰与行业政策热点。</p>
+          </div>
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 内容资产</div>
+            <p class="text-sm text-ink2 leading-relaxed">建立燃气行业政策库与事故案例库，沉淀可复用素材体系；产出《冬季燃气设备自查指南》等专题。</p>
+          </div>
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 业务成果</div>
+            <p class="text-sm text-ink2 leading-relaxed">单篇最高阅读 2.5W+，平均打开率 12%（远超行业均值 30%+）；爆款内容被 20+ 社区物业作为安全宣传素材采用。</p>
+          </div>
+        </div>
+
+        <div class="border-t border-b b-rule py-5 flex flex-wrap gap-x-10 gap-y-3">
+          <div>
+            <div class="display-num text-3xl text-ink tnum">80<span class="text-vermilion">+</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">原创文章</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-ink tnum">2.5<span class="text-vermilion">万</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">单篇最高阅读</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-vermilion tnum">12%</div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">平均打开率</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-ink tnum">20<span class="text-vermilion">+</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">外部采用</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 03 -->
+    <article class="case grid grid-cols-12 gap-6 lg:gap-10 cursor-default">
+      <div class="col-span-12 lg:col-span-3">
+        <div class="mono text-[11px] tracking-[0.25em] text-vermilion mb-3">CASE / 03</div>
+        <div class="serif text-mute text-sm mb-2">2025.03 — 2025.05</div>
+        <div class="serif text-mute text-sm mb-6">昊之鼎信息技术 · 编导实习生</div>
+        <div class="mono text-[10px] tracking-widest text-mute uppercase">DELIVERABLES</div>
+        <div class="serif text-sm mt-2 text-ink2">广告脚本 · 拍摄规范 · 合规过审 · 投放链路认知</div>
+      </div>
+
+      <div class="col-span-12 lg:col-span-9">
+        <h3 class="case-title serif text-2xl md:text-4xl font-bold mb-3 transition-colors leading-tight">
+          腾讯一级代理 · 大健康短视频投放业务
+          <span class="case-arrow inline-block ml-2 text-vermilion text-xl">↗</span>
+        </h3>
+
+        <p class="pullq text-lg md:text-xl text-ink2 max-w-[60ch] mb-8 border-l-2 border-vermilion pl-5">
+          在月均三千万投放规模的真实业务里，理解"内容—投放—转化"完整链路与标准化流程对规模化运转的关键作用。
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 业务理解</div>
+            <p class="text-sm text-ink2 leading-relaxed">跟进大健康（保健品 / 医疗器械 / 健康服务）短视频投放，参与上百条广告内容策划，建立对商业链路的系统认知。</p>
+          </div>
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 跨部门协作</div>
+            <p class="text-sm text-ink2 leading-relaxed">与策划、摄影、剪辑、投放团队多线协同推进交付，通过前期脚本规范化提升合规率与过审率。</p>
+          </div>
+          <div>
+            <div class="mono text-[10px] tracking-widest text-mute uppercase mb-1">⊹ 关键收获</div>
+            <p class="text-sm text-ink2 leading-relaxed">体会标准化流程对业务规模化的关键作用，把"创意/合规/效果"的三角约束变成具体的可执行 SOP。</p>
+          </div>
+        </div>
+
+        <div class="border-t border-b b-rule py-5 flex flex-wrap gap-x-10 gap-y-3">
+          <div>
+            <div class="display-num text-3xl text-ink tnum">3,000<span class="text-vermilion">万+</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">月均投放</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-ink tnum">100<span class="text-vermilion">+</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">广告策划参与</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-ink tnum">T1</div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">腾讯一级代理</div>
+          </div>
+          <div>
+            <div class="display-num text-3xl text-vermilion tnum">3<span>赛道</span></div>
+            <div class="text-[10px] mono uppercase tracking-widest text-mute mt-1">大健康细分</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ==================== SKILLS ==================== -->
+<section id="skills" class="py-24 lg:py-32 px-6 lg:px-20">
+  <div class="max-w-[1100px] mx-auto">
+
+    <div class="flex items-baseline gap-4 mb-10">
+      <span class="sec-num">§ 04 / CAPABILITIES</span>
+      <span class="text-mute2 mono text-[11px]">— 能力图谱</span>
+    </div>
+
+    <h2 class="serif text-3xl md:text-5xl font-bold mb-16 leading-tight">
+      内容 · 运营 · 视觉<br>
+      <span class="ital display text-mute font-normal">— a triple-stack you don't usually find in one person.</span>
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+      <div>
+        <div class="flex items-baseline justify-between mb-6 border-b border-ink pb-2">
+          <h3 class="serif text-xl font-bold">内容 / Content</h3>
+          <span class="mono text-[10px] text-vermilion">A</span>
+        </div>
+        <ul class="space-y-3 text-sm text-ink2">
+          <li class="ribbon-item pl-5"><span class="serif">选题策划与栏目化运营</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">图文撰写 · 标题优化</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">短视频脚本 / 分镜</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">爆款拆解 · 热点判断</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">品牌传播文案</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="flex items-baseline justify-between mb-6 border-b border-ink pb-2">
+          <h3 class="serif text-xl font-bold">运营 / Operations</h3>
+          <span class="mono text-[10px] text-vermilion">A</span>
+        </div>
+        <ul class="space-y-3 text-sm text-ink2">
+          <li class="ribbon-item pl-5"><span class="serif">数据看板与多维复盘</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">A/B 测试与快速迭代</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">用户洞察 / 社区互动</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">项目管理 · 跨部门协作</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">Excel · 数据透视 · AHP</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="flex items-baseline justify-between mb-6 border-b border-ink pb-2">
+          <h3 class="serif text-xl font-bold">视觉 / Visual</h3>
+          <span class="mono text-[10px] text-vermilion">A</span>
+        </div>
+        <ul class="space-y-3 text-sm text-ink2">
+          <li class="ribbon-item pl-5"><span class="serif">摄影 · 人像 / 纪实 / 风光</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">视频拍摄 · 镜头语言</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">剪辑 / 调色 / 字幕</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">封面 / 海报设计</span></li>
+          <li class="ribbon-item pl-5"><span class="serif">无人机航拍</span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div>
+        <div class="flex justify-between items-baseline mb-2">
+          <span class="serif text-base font-medium">中文 / Chinese</span>
+          <span class="mono text-[10px] text-mute">NATIVE</span>
+        </div>
+        <div class="h-1 bg-rule"><div class="h-1 bg-ink" style="width:100%"></div></div>
+      </div>
+      <div>
+        <div class="flex justify-between items-baseline mb-2">
+          <span class="serif text-base font-medium">English</span>
+          <span class="mono text-[10px] text-mute">TOEFL 100 / B2-C1</span>
+        </div>
+        <div class="h-1 bg-rule"><div class="h-1 bg-vermilion" style="width:78%"></div></div>
+      </div>
+      <div>
+        <div class="flex justify-between items-baseline mb-2">
+          <span class="serif text-base font-medium">한국어 / Korean</span>
+          <span class="mono text-[10px] text-mute">TOPIK 3 / 学习中</span>
+        </div>
+        <div class="h-1 bg-rule"><div class="h-1 bg-vermilion" style="width:50%"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== ABOUT (EDU + HONORS) ==================== -->
+<section id="about" class="py-24 lg:py-32 px-6 lg:px-20 bg-paperdark relative">
+
+  <div class="vert-mobile-hide absolute right-4 top-24 vert mono text-[10px] tracking-[0.35em] text-mute uppercase">
+    EDUCATION & HONORS · 学历 / 荣誉
+  </div>
+
+  <div class="max-w-[1100px] mx-auto">
+
+    <div class="flex items-baseline gap-4 mb-10">
+      <span class="sec-num">§ 05 / EDUCATION & HONORS</span>
+      <span class="text-mute2 mono text-[11px]">— 学历与荣誉</span>
+    </div>
+
+    <h2 class="serif text-3xl md:text-5xl font-bold mb-16 leading-tight">编导本科 → 工商管理硕士，<br>一条从"<span class="text-vermilion">讲故事</span>"到"<span class="text-vermilion">看商业</span>"的路径。</h2>
+
+    <div class="grid grid-cols-12 gap-10">
+
+      <div class="col-span-12 lg:col-span-7">
+        <div class="mono text-[10px] tracking-widest text-mute uppercase mb-6">— EDUCATION / 教育背景</div>
+
+        <div class="border-l-2 border-vermilion pl-8 mb-10 relative">
+          <div class="absolute -left-2 top-0 w-3 h-3 bg-vermilion rounded-full"></div>
+          <div class="mono text-[11px] text-vermilion mb-1 tracking-wider">2025.09 — 至今 · 在读</div>
+          <h3 class="serif text-2xl font-bold mb-1">国立木浦大学（韩国）</h3>
+          <p class="serif text-mute2 mb-3">工商管理 · 硕士</p>
+          <div class="flex flex-wrap gap-x-6 gap-y-1 text-sm text-ink2 serif">
+            <span>GPA <strong class="text-ink">4.33 / 5.00</strong></span>
+            <span>专业排名 <strong class="text-ink">Top 3%</strong></span>
+            <span class="text-vermilion">全南人才奖学金</span>
+          </div>
+          <p class="text-xs text-mute mt-3 leading-relaxed serif">核心课程：管理学原理 · 国际经济与贸易 · 财务分析与决策 · 供应链管理 · 市场营销管理 · 商业环境与政策分析</p>
+        </div>
+
+        <div class="border-l-2 border-rule pl-8 relative">
+          <div class="absolute -left-2 top-0 w-3 h-3 bg-rule rounded-full"></div>
+          <div class="mono text-[11px] text-mute mb-1 tracking-wider">2021.08 — 2025.06</div>
+          <h3 class="serif text-2xl font-bold mb-1">河北传媒学院</h3>
+          <p class="serif text-mute2 mb-3">广播电视编导 · 本科</p>
+          <div class="flex flex-wrap gap-x-6 gap-y-1 text-sm text-ink2 serif">
+            <span>GPA <strong class="text-ink">3.5 / 5.00</strong></span>
+            <span>专业排名 <strong class="text-ink">Top 5%</strong></span>
+            <span class="text-vermilion">三年校级三好学生 · 二等奖学金</span>
+          </div>
+          <p class="text-xs text-mute mt-3 leading-relaxed serif">核心课程：视听语言 · 影视剧作 · 纪录片创作 · 影视摄影 · 融媒体综艺节目策划 · 广告创意与策划 · 新闻采访与写作 · 电视栏目创意策划</p>
+        </div>
+      </div>
+
+      <div class="col-span-12 lg:col-span-5">
+        <div class="mono text-[10px] tracking-widest text-mute uppercase mb-6">— SELECTED HONORS / 代表荣誉</div>
+
+        <div class="space-y-4">
+          <div class="border-b b-rule pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">全国大学生广告艺术大赛</h4>
+              <span class="mono text-[10px] text-mute">全国优秀奖</span>
+            </div>
+          </div>
+          <div class="border-b b-rule pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">河北省高校摄影大赛</h4>
+              <span class="mono text-[10px] text-mute">二等奖</span>
+            </div>
+          </div>
+          <div class="border-b b-rule pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">大学生基本技能大赛（摄影专项）</h4>
+              <span class="mono text-[10px] text-vermilion">一等奖</span>
+            </div>
+          </div>
+          <div class="border-b b-rule pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">中国大学生电视节</h4>
+              <span class="mono text-[10px] text-mute">优秀作品</span>
+            </div>
+          </div>
+          <div class="border-b b-rule pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">戛纳世界电影节</h4>
+              <span class="mono text-[10px] text-mute">青年电影人提名</span>
+            </div>
+          </div>
+          <div class="border-b b-rule pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">Athvikvaruni Intl. Film Festival</h4>
+              <span class="mono text-[10px] text-vermilion">最佳国际短片</span>
+            </div>
+          </div>
+          <div class="border-b b-rule pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">意大利威尼托国际电影节</h4>
+              <span class="mono text-[10px] text-mute">入围提名</span>
+            </div>
+          </div>
+          <div class="pb-3">
+            <div class="flex justify-between items-baseline">
+              <h4 class="serif font-medium">东南学院国际电影节</h4>
+              <span class="mono text-[10px] text-mute">最佳短片制片人</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CONTACT ==================== -->
+<section id="contact" class="py-24 lg:py-32 px-6 lg:px-20 bg-ink text-paper relative overflow-hidden">
+
+  <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
+    <span class="display ital text-[200px] md:text-[400px] font-black text-paper select-none">Hire&nbsp;me.</span>
+  </div>
+
+  <div class="max-w-[1100px] mx-auto relative">
+
+    <div class="flex items-baseline gap-4 mb-10">
+      <span class="mono text-[11px] tracking-[0.25em] text-vermilion">§ 06 / CONTACT</span>
+      <span class="text-mute2 mono text-[11px]">— 联系方式</span>
+    </div>
+
+    <h2 class="serif text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-[1.05]">
+      如果你的团队<br>
+      正在寻找一个<br>
+      会<span class="text-vermilion">运营</span>、也会<span class="text-vermilion">拍</span>的人 ——
+    </h2>
+    <p class="serif text-xl text-mute2 mb-16 max-w-[55ch]">我现在 open to hire，校招、实习、暑期项目都欢迎聊聊。</p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 border-t border-mute2 pt-10">
+
+      <div>
+        <div class="mono text-[10px] tracking-widest text-mute2 uppercase mb-3">电话 / Phone</div>
+        <a href="tel:+8613303718998" class="serif text-lg text-paper link-u">+86 133 0371 8998</a>
+      </div>
+
+      <div>
+        <div class="mono text-[10px] tracking-widest text-mute2 uppercase mb-3">邮箱 / Email</div>
+        <a href="mailto:13303718998@163.com" class="serif text-lg text-paper link-u break-all">13303718998@163.com</a>
+      </div>
+
+      <div>
+        <div class="mono text-[10px] tracking-widest text-mute2 uppercase mb-3">微信 / WeChat</div>
+        <span class="serif text-lg text-paper">A13303718998</span>
+      </div>
+
+      <div>
+        <div class="mono text-[10px] tracking-widest text-vermilion uppercase mb-3">小红书 / 作品集</div>
+        <a href="https://www.xiaohongshu.com/user/profile/5d136363000000001203c04e" target="_blank" rel="noopener" class="serif text-lg text-paper link-u">@两只鸭 ↗</a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="border-t border-rule py-8 px-6 lg:px-20 bg-ink text-mute2">
+  <div class="max-w-[1100px] mx-auto flex flex-col md:flex-row justify-between items-center gap-3 text-[11px] mono tracking-[0.2em] uppercase">
+    <div>© 2026 GUO ZIXIN · ALL RIGHTS RESERVED</div>
+    <div>HAND-CRAFTED · ONE-PAGE · NO TEMPLATE</div>
+    <div>VOL.01 / 2026</div>
+  </div>
+</footer>
+
+<script>
+  const sections = document.querySelectorAll('section[id], header[id]');
+  const navItems = document.querySelectorAll('.nav-item');
+
+  const setActive = (id) => {
+    navItems.forEach(n => {
+      const href = n.getAttribute('href');
+      if (href === '#' + id) n.classList.add('active');
+      else n.classList.remove('active');
+    });
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) setActive(entry.target.id);
+    });
+  }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+
+  sections.forEach(s => observer.observe(s));
+
+  const reveals = document.querySelectorAll('.case');
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = 1;
+        e.target.style.transform = 'translateY(0)';
+        revealObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  reveals.forEach(r => {
+    r.style.opacity = 0;
+    r.style.transform = 'translateY(30px)';
+    r.style.transition = 'opacity 0.9s ease, transform 0.9s ease';
+    revealObs.observe(r);
+  });
+</script>
+
+</body>
+</html>
